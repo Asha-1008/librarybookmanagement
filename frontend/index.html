@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Library — Home</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card header">
+      <div class="brand">
+        <div class="logo">LB</div>
+        <div>
+          <h1>Library Book Management</h1>
+          <h2>Simple demo with HTML / CSS / JS (localStorage)</h2>
+        </div>
+      </div>
+
+      <div>
+        <button class="btn" onclick="location.href='admin-login.html'">Admin Login</button>
+        <button class="btn" onclick="location.href='user-login.html'">User Login</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3>About this demo</h3>
+      <p style="color:var(--muted)">
+        Admin can add/update/rename/delete books. Users can read, add to library, and favorite books. Data is stored in your browser localStorage.
+      </p>
+      <div style="margin-top:12px">
+        <strong>Demo accounts</strong>
+        <ul style="color:var(--muted)">
+          <li><code>admin@example.com</code> / <code>admin123</code> (Admin)</li>
+          <li><code>user@example.com</code> / <code>user123</code> (User)</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+<script src="app.js"></script>
+</body>
+</html>

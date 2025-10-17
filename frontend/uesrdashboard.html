@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>User Dashboard</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card header">
+      <div class="brand">
+        <div class="logo">US</div>
+        <div>
+          <h1>User Library</h1>
+          <h2>Read, favourite, add to your library</h2>
+        </div>
+      </div>
+      <div>
+        <button class="btn ghost small" id="logout-user">Logout</button>
+        <button class="btn" onclick="location.href='admin.html'">Preview Admin</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="topbar">
+        <div>
+          <input id="user-search" class="search" placeholder="Search books..." />
+        </div>
+        <div style="display:flex;gap:8px">
+          <button class="btn ghost small" id="show-all">All</button>
+          <button class="btn ghost small" id="show-favs">Favorites</button>
+          <button class="btn ghost small" id="show-library">My Library</button>
+        </div>
+      </div>
+
+      <div id="user-books" class="grid" style="margin-top:12px"></div>
+    </div>
+  </div>
+
+  <!-- read modal -->
+  <div id="read-modal" class="modal-backdrop">
+    <div class="modal">
+      <h3 id="read-title"></h3>
+      <p id="read-desc" style="color:var(--muted)"></p>
+      <div style="display:flex;justify-content:flex-end;margin-top:12px">
+        <button class="btn ghost" onclick="closeRead()">Close</button>
+      </div>
+    </div>
+  </div>
+
+<script src="app.js"></script>
+</body>
+</html>
